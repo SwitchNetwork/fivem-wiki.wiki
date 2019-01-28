@@ -23,7 +23,7 @@ end)
 ```
 
 ***
-### [test](././blips)
+### [test](../../blips)
 
 Index | Code Name | Image
 ------------ | ------------- | -------------
