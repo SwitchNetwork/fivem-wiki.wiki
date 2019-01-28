@@ -13,5 +13,5 @@ TriggerClientEvent('example', "Panic Button", "Code 99", msg, 'CHAR_CALL911', 0)
 
 ### Notification images
 
-Index | Code Name | Image 
+Name | Code Name | Image 
 ------------ | ------------- | -------------
