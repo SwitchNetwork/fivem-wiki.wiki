@@ -8,7 +8,8 @@ local example = function(title, subject, msg, icon, iconType)
 ```
 
 ```lua
-TriggerClientEvent('example', "Panic Button", "Code 99", msg, 'CHAR_CALL911', 0)```
+TriggerClientEvent('example', "Panic Button", "Code 99", msg, 'CHAR_CALL911', 0)
+```
 
 ### Notification images
 
