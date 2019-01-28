@@ -1,0 +1,1 @@
+_No credit is taken for any information provided on this Github Wiki. It is here for a source of information about the FiveM Project (https://fivem.net) All information is here for the community to use._
