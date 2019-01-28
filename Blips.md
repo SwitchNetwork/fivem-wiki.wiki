@@ -23,7 +23,7 @@ end)
 ```
 
 ***
-### [test](../../blob/master/blips/radar_higher.png)
+### [test](../blob/master/blips/radar_higher.png)
 
 Index | Code Name | Image
 ------------ | ------------- | -------------
