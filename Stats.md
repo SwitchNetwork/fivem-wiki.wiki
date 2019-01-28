@@ -6,10 +6,10 @@ StatSetInt('MP0_SHOOTING_ABILITY', 100, true) -- Set MP0 shooting modifier to 10
 ### Player
 Code Name| Player
 ------------ | -------------
-MP0 (mp_zero) | Multiplayer Character
-SP0 (player_zero) | Michael
-SP1 (player_one) | Franklin
-SP2 (player_two) | Trevor
+SP0 | Michael
+SP1 | Franklin
+SP2 | Trevor
+MP0 | Multiplayer Character
 
 
 ### Stats/Modifiers
