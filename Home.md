@@ -1,1 +1,5 @@
-Welcome to the fivem-wiki wiki!
+Welcome to the (unofficial) fivem wiki!
+
+
+* [Controls](./Controls)
+* [Blips](./Blips)
