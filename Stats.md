@@ -24,4 +24,7 @@ WHEELIE_ABILITY | Bike skill modifier
 FLYING_ABILITY | Flying modifier
 SHOOTING_ABILITY | Shooting modifier
 STEALTH_ABILITY | Stealth modifier
+- | -
+BANK_BALANCE | Player bank balance
+MP0_WALLET_BALANCE | Online player cash balance
 
