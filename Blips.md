@@ -23,9 +23,9 @@ end)
 ```
 
 ***
-### [test](../blob/master/blips/radar_higher.png)
+### The blips...
 
-Index | Code Name | Image
+Image | Code Name | Index (ID)
 ------------ | ------------- | -------------
 ![](../blob/master/blips/radar_higher.png?raw=true) | radar_higher | 0 
 ![](../blob/master/blips/radar_level.png?raw=true) | radar_level | 1 
