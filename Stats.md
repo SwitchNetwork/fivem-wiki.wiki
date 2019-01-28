@@ -1,0 +1,1 @@
+StatSetInt('MP0_SHOOTING_ABILITY', 100, true)
