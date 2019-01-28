@@ -18,4 +18,4 @@ end)
 
 Image | Code Name |
 ------------ | ------------- | -------------
-![](../blob/master/notifications/CHAR_ABIGAIL.png?raw=true) | CHAR_ABIGAIL |
+![](../blob/master/notifications/CHAR_ABIGAIL.png?raw=true) | CHAR_ABIGAIL
