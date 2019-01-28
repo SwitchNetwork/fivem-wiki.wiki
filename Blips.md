@@ -27,7 +27,7 @@ end)
 
 Index | Code Name | Image
 ------------ | ------------- | -------------
-![](https://docs.fivem.net/blips/radar_higher.png) | radar_higher | 0 
+![](../blips/radar_higher.png) | radar_higher | 0 
 ![](https://docs.fivem.net/blips/radar_level.png) | radar_level | 1 
 ![](https://docs.fivem.net/blips/radar_lower.png) | radar_lower | 2 
 ![](https://docs.fivem.net/blips/radar_police_ped.png) | radar_police_ped | 3 
