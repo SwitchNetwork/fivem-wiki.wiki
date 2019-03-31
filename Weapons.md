@@ -5,7 +5,7 @@ GiveWeaponToPed(ped, GetHashKey("WEAPON_COMBATPISTOL"), 120, false, false)
 
 
 ***
-### The actual controls...
+### The weapons...
 
 Category | Base Name | Code Name
 ------------ | ------------- | -------------
