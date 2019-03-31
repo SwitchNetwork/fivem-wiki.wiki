@@ -15,3 +15,22 @@ Melee | Nightstick | WEAPON_NIGHTSTICK
 Melee | Hammer | WEAPON_HAMMER
 Melee | Baseball Bat | WEAPON_BAT
 Melee | Golf Club | WEAPON_GOLFCLUB
+Melee | Crowbar | WEAPON_CROWBAR
+Melee | Broken Bottle | WEAPON_BOTTLE
+Melee | Antique Cavalry Dagger | WEAPON_DAGGER
+Melee | Hatchet | WEAPON_HATCHET
+Melee | Machete | WEAPON_MACHETE
+Melee | Flashlight | WEAPON_FLASHLIGHT
+Melee | Switchblade | WEAPON_SWITCHBLADE
+Special | Proximity Mine | WEAPON_PROXMINE
+Special | BZ Gas | WEAPON_BZGAS
+Special | Tear Gas | WEAPON_SMOKEGRENADE
+Special | Molotov | WEAPON_MOLOTOV
+Special | Fire Extinguisher | WEAPON_FIREEXTINGUISHER
+Special | Jerry Can | WEAPON_PETROLCAN
+Special | Snowball | WEAPON_SNOWBALL
+Special | Flare | WEAPON_FLARE
+Special | Ball | WEAPON_BALL
+
+
+
