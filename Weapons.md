@@ -22,6 +22,9 @@ Melee | Hatchet | WEAPON_HATCHET
 Melee | Machete | WEAPON_MACHETE
 Melee | Flashlight | WEAPON_FLASHLIGHT
 Melee | Switchblade | WEAPON_SWITCHBLADE
+
+Category | Base Name | Code Name
+------------ | ------------- | -------------
 Special | Proximity Mine | WEAPON_PROXMINE
 Special | BZ Gas | WEAPON_BZGAS
 Special | Tear Gas | WEAPON_SMOKEGRENADE
