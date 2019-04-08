@@ -6,5 +6,5 @@ Welcome to the (unofficial) fivem wiki!
 
 
 
-
-Installing FiveM (How to Install, System Requirements)
+# Client Pages
+* [Downloading, Installing and Uninstalling FiveM](https://github.com/ModoSN/fivem-wiki/wiki/Downloading,-Installing-and-Uninstalling-FiveM-Client)
