@@ -17,3 +17,14 @@ Storage¹ | 72GB + ~4GB¹ | 72GB + 8GB¹
 OS | Windows 7 | Windows 10
 
 ¹ 72GB for GTAV + FiveM Game Cache Files
+
+
+# Uninstalling FiveM
+**If you have installed FiveM in it's own folder:**
+* Delete that folder.
+
+**If it is not:**
+* Press Windows Key + R
+* Type %localappdata% into the run dialog box.
+* Press enter or click "ok".
+* Delete folder called "FiveM".
