@@ -1,5 +1,9 @@
-Go to https://fivem.net/ and click the "Download Client" button. 
-You will have to agree to the [FiveM Terms of Service](https://runtime.fivem.net/fivem-service-agreement-2.pdf).
+
+# Installing FiveM
+* Go to [https://fivem.net/](https://fivem.net/) and click "Download Client".
+* Agree to the [FiveM Terms of Service](https://runtime.fivem.net/fivem-service-agreement-2.pdf) (if you do agree).
+* Launch the downloaded file "FiveM.exe".
+
 
 # System Requirements
 Hardware | Minimum | Recommended
