@@ -5,6 +5,7 @@
 * Launch the downloaded file "FiveM.exe".
  
 ¹ You must have an updated, legal copy of GTAV Installed on your machine.
+ 
 ² You must have Rockstar Warehouse/Social Club **or ** the Steam Version of GTAV.
 
 
