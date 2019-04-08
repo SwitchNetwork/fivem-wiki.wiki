@@ -11,3 +11,7 @@ Welcome to the (unofficial) fivem wiki!
 ### Developer Pages
 * [Controls](./Controls)
 * [Blips](./Blips)
+* [Picture Notifications](./Picture-Notifications)
+* [Resource Manifest](./Resource-Manifest)
+* [Stats](./Stats)
+* [Weapons](./Weapons)
