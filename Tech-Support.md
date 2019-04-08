@@ -24,9 +24,12 @@
  
 *** 
  
-### Windows Version?
-* What windows version are you running? (I.e. Windows 10 Version 1803) 
- 
+### Find Windows Version
+* Press Windows Key + R
+* Enter "winver" into the run dialog box and click "ok" or press the enter key.
+* A window will popup with your Windows information.
+* Included the OS and Version in your Technical Support post. (E.g. Windows 10 Version 1803)
+
 ![](../blob/master/screenshots/run-winver.png?raw=true)
 ![](../blob/master/screenshots/winver.png?raw=true)
  
