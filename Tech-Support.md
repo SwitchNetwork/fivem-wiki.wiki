@@ -32,9 +32,15 @@
 ![](../blob/master/screenshots/run-winver.png?raw=true)
 ![](../blob/master/screenshots/winver.png?raw=true)
 
+***
 
-**Windows version?**
-**Did you try to delete caches.xml and try again?**
+### Did you try to delete caches.xml and try again?
+* Your caches.xml file can be found in your FiveM application data folder.¹
+ 
+¹This folder will be where you installed FiveM or in %localappdata%
+![](../blob/master/screenshots/cachesxml.png?raw=true)
+
+***
 
 
 **Error screenshot (if any)**
