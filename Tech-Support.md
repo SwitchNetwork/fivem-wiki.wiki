@@ -1,5 +1,13 @@
 
 
+
+### Find GTA V Version
+* Navigate to the location of GTA5.exe
+* Right click GTA5.exe
+* Click "properties".
+* Click "details".
+* Your GTA Version is the "File version".
+
 ![](https://i.imgur.com/GmqQ5qZ.png)
 
 
