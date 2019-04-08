@@ -8,6 +8,7 @@
  
 ² You must have Rockstar Warehouse/Social Club **or** the Steam Version of GTAV.
 
+***
 
 # System Requirements
 Hardware | Minimum | Recommended
@@ -20,6 +21,7 @@ OS | Windows 7 | Windows 10
 
 ¹ 72GB for GTAV + FiveM Game Cache Files
 
+***
 
 # Uninstalling FiveM
 **If you have installed FiveM in it's own folder:**
