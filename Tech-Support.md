@@ -8,7 +8,7 @@
 * Click "details".
 * Your GTA Version is the "File version".
 
-![](https://i.imgur.com/GmqQ5qZ.png)
+![](../blob/master/screenshots/gtadir.png?raw=true)
 
 ***
 
@@ -25,10 +25,18 @@
 ### Steam/CD/Social Club?
 * Where did you get the game from? Where do you launch it?
 
+***
+
+### Windows Version?
+* What windows version are you running? (I.e. Windows 10 Version 1803)
+![](../blob/master/screenshots/run-winver.png?raw=true)
+![](../blob/master/screenshots/winver.png?raw=true)
 
 
 **Windows version?**
 **Did you try to delete caches.xml and try again?**
+
+
 **Error screenshot (if any)**
 **System specifications**
 **What did you do to get this issue?**
