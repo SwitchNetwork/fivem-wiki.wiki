@@ -10,12 +10,23 @@
 
 ![](https://i.imgur.com/GmqQ5qZ.png)
 
+***
+
+### Up to date?
+ * Ensure you have no pending game updates for GTA V.
+
+***
+
+### Legit or Pirate Copy
+* FiveM will only work on legally obtained versions of GTA V. If you pirated your game then FiveM will not work.
+
+***
+
+### Steam/CD/Social Club?
+* Where did you get the game from? Where do you launch it?
 
 
-**GTA V version?**
-**Up to date?**
-**Legit or Pirate copy?**
-**Steam/CD/Social Club?**
+
 **Windows version?**
 **Did you try to delete caches.xml and try again?**
 **Error screenshot (if any)**
