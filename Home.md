@@ -2,7 +2,7 @@ Welcome to the (unofficial) fivem wiki!
 
 
 ### Client Pages
-* [Downloading, Installing and Uninstalling FiveM](./Downloading,-Installing-and-Uninstalling-FiveM-Client)
+* [Downloading, Installing and Uninstalling FiveM (System Specs)](./Downloading,-Installing-and-Uninstalling-FiveM-Client)
 
 
 ### Server Pages
