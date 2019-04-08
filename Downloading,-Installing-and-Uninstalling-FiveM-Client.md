@@ -1,10 +1,11 @@
 
-# Installing FiveM¹
+# Installing FiveM¹²
 * Go to [https://fivem.net/](https://fivem.net/) and click "Download Client".
 * Agree to the [FiveM Terms of Service](https://runtime.fivem.net/fivem-service-agreement-2.pdf) (if you do agree).
 * Launch the downloaded file "FiveM.exe".
  
 ¹ You must have an updated, legal copy of GTAV Installed on your machine.
+² You must have Rockstar Warehouse/Social Club **or ** the Steam Version of GTAV.
 
 
 # System Requirements
