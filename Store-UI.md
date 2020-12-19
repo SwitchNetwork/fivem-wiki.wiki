@@ -4,7 +4,9 @@ https://github.com/iTexZoz/RageUI
 ***
 
 ### Lua Example
-`RageUI.CreateMenu("", "SubTitle", nil, nil, "shopui_title_gunclub", "shopui_title_gunclub")`
+```lua
+RageUI.CreateMenu("", "SubTitle", nil, nil, "shopui_title_gunclub", "shopui_title_gunclub")
+```
 ***
 ### C# Example
 ***
