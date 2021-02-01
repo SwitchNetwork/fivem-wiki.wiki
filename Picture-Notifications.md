@@ -18,7 +18,7 @@ end
 ### The notification images...
 
 Image | Code Name
------------- | -------------
+---- | -------------
 ![](../blob/master/notifications/CHAR_ABIGAIL.PNG?raw=true) | CHAR_
 ![](../blob/master/notifications/CHAR_ACTING_UP.PNG?raw=true) | CHAR_
 ![](../blob/master/notifications/CHAR_AGENT14.PNG?raw=true) | CHAR_
