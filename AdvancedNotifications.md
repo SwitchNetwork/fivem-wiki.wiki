@@ -1,10 +1,4 @@
-### Lua Example
-```lua
-ShowAdvNotification("CHAR_CALL911", "Dispatch", "Emergency assistance", "Officer requires ~r~emergency assistance ~s~at ~y~".. streetname)
--- ShowAdvNotification(image, title, subtitle, message)
-```
-
-### Required Function
+### Required function
 ```lua
 function ShowAdvNotification(image, title, subtitle, text)
 	SetNotificationTextEntry("STRING");
@@ -13,6 +7,15 @@ function ShowAdvNotification(image, title, subtitle, text)
 	DrawNotification(false, true);
 end
 ```
+
+### Lua example
+```lua
+-- ShowAdvNotification(image, title, subtitle, message)
+ShowAdvNotification("CHAR_CALL911", "Dispatch", "Emergency assistance", "Officer needs help!")
+```
+
+### In-game example
+![](https://wiki.gtanet.work/images/thumb/2/26/NotificationPicture_CHAR_ABIGAIL.png/300px-NotificationPicture_CHAR_ABIGAIL.png)
 
 ***
 ### The notification images...
