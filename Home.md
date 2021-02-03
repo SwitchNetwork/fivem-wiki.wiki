@@ -5,6 +5,9 @@
 ### Resources
 * [Resource Manifest](https://github.com/ModoSN/fivem-wiki/wiki/FXManifest)
 
+### Notifications/UI
+* [Image Notifications](https://github.com/ModoSN/fivem-wiki/wiki/Advanced-Notifications)
+
 ### Game
 * [Blips](https://github.com/ModoSN/fivem-wiki/wiki/Blips)
 * [Controls](https://github.com/ModoSN/fivem-wiki/wiki/Controls)
