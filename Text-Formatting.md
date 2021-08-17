@@ -1,9 +1,9 @@
-**r**ed
-**b**lue
-**g**reen
-**y**ellow
-**p**urple
-**o**range
+**r** ed
+**b** lue
+**g** reen
+**y** ellow
+**p** urple
+**o** range
 --
 **c** - grey
 **m** - dark grey
