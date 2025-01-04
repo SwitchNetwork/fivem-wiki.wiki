@@ -25,7 +25,7 @@ Image | Code Name
 ![](../blob/master/notifications/CHAR_ABIGAIL.PNG?raw=true) | CHAR_ABIGAIL
 ![](../blob/master/notifications/CHAR_ACTING_UP.PNG?raw=true) | CHAR_ACTING_UP
 ![](../blob/master/notifications/CHAR_AGENT14.PNG?raw=true) | CHAR_AGENT14
-![](../blob/master/notifications/CHAR_AIRMECH.PNG?raw=true) | CHAR_AIRMECH
+![](../blob/master/notifications/char_airmech.PNG?raw=true) | CHAR_AIRMECH
 ![](../blob/master/notifications/CHAR_ALL_PLAYERS_CONF.PNG?raw=true) | CHAR_ALL_PLAYERS_CONF
 ![](../blob/master/notifications/CHAR_AMANDA.PNG?raw=true) | CHAR_AMANDA
 ![](../blob/master/notifications/CHAR_AMMUNATION.PNG?raw=true) | CHAR_AMMUNATION
