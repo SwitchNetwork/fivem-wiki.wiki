@@ -148,7 +148,7 @@ Image | Code Name
 ![](../blob/master/notifications/CHAR_MP_GERALD.PNG?raw=true) | CHAR_MP_GERALD  
 ![](../blob/master/notifications/CHAR_MP_JULIO.PNG?raw=true) | CHAR_MP_JULIO  
 ![](../blob/master/notifications/CHAR_MP_MECHANIC.PNG?raw=true) | CHAR_MP_MECHANIC  
-![](../blob/master/notifications/CHAR_MP_MERRYWETHER.PNG?raw=true) | CHAR_MP_MERRYWETHER  
+![](../blob/master/notifications/CHAR_MP_MERRYWEATHER.PNG?raw=true) | CHAR_MP_MERRYWEATHER  
 ![](../blob/master/notifications/CHAR_MP_MEX_BOSS.PNG?raw=true) | CHAR_MP_MEX_BOSS  
 ![](../blob/master/notifications/CHAR_MP_MEX_DOCKS.PNG?raw=true) | CHAR_MP_MEX_DOCKS  
 ![](../blob/master/notifications/CHAR_MP_MEX_LT.PNG?raw=true) | CHAR_MP_MEX_LT  
